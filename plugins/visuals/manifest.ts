@@ -5,6 +5,7 @@ import { visualCatalog } from "./catalog.ts";
 import type { VisualMode } from "./settings.ts";
 
 const ptBR = loadPluginLocale(import.meta.url);
+const bg = loadPluginLocale(import.meta.url, "bg");
 
 export const VISUALS_MANIFEST: BuiltInPluginManifest = {
   id: "visuals",
@@ -34,7 +35,7 @@ export const VISUALS_MANIFEST: BuiltInPluginManifest = {
     "Draw a flowchart of our release approval process",
   ],
   adds: "Adds interactive charts, timelines, and diagrams with PDF and ZIP export.",
-  locales: ptBR ? { "pt-BR": ptBR } : undefined,
+  locales: ptBR || bg ? { ...(ptBR ? { "pt-BR": ptBR } : {}), ...(bg ? { bg } : {}) } : undefined,
 };
 
 function catalogLines(): string[] {

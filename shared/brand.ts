@@ -4,7 +4,7 @@
 // (envPrefix, storagePrefix, cookieName, bundleId) are locale-invariant; user-facing brand copy
 // is keyed by locale so the harness works cleanly in multiple languages.
 
-export type Locale = "en" | "pt-BR";
+export type Locale = "en" | "pt-BR" | "bg";
 
 export interface LocaleOption {
   code: Locale;
@@ -23,6 +23,7 @@ export interface BrandCopy {
 export const SUPPORTED_LOCALES: readonly LocaleOption[] = [
   { code: "en", label: "English", languageName: "English" },
   { code: "pt-BR", label: "Português (Brasil)", languageName: "Portuguese (Brazil)" },
+  { code: "bg", label: "Български", languageName: "Bulgarian" },
 ];
 
 export const BRAND = {
@@ -59,6 +60,12 @@ export const BRAND = {
       description: "Assistente pessoal local com memória, habilidades, plugins, voz e aprovações sob seu controle.",
       assistantRole: "um assistente pessoal",
     },
+    bg: {
+      name: "Unswitch",
+      tagline: "Персонален асистент с отворен код за хора, които работят със знания.",
+      description: "Локален персонален асистент с памет, умения, плъгини, глас и одобрения под ваш контрол.",
+      assistantRole: "персонален асистент",
+    },
   } as Record<Locale, BrandCopy>,
 } as const;
 
@@ -66,6 +73,7 @@ export function normalizeLocale(input?: string | null): Locale {
   if (!input) return BRAND.defaultLocale;
   const lower = input.trim().toLowerCase();
   if (lower === "pt" || lower.startsWith("pt-")) return "pt-BR";
+  if (lower === "bg" || lower.startsWith("bg-")) return "bg";
   return "en";
 }
 

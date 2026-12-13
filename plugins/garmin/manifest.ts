@@ -3,6 +3,7 @@ import { PLUGIN_CAPABILITY_META } from "../../shared/capabilities.ts";
 import { loadPluginLocale, type BuiltInPluginManifest } from "../../server/core/plugins.ts";
 
 const ptBR = loadPluginLocale(import.meta.url);
+const bg = loadPluginLocale(import.meta.url, "bg");
 
 export const GARMIN_MANIFEST: BuiltInPluginManifest = {
   id: "garmin",
@@ -31,7 +32,7 @@ export const GARMIN_MANIFEST: BuiltInPluginManifest = {
     "Plot my weekly training volume and VO2 max trend for the last 30 days",
   ],
   adds: "Adds six read-only Garmin Connect health tools.",
-  locales: ptBR ? { "pt-BR": ptBR } : undefined,
+  locales: ptBR || bg ? { ...(ptBR ? { "pt-BR": ptBR } : {}), ...(bg ? { bg } : {}) } : undefined,
 };
 
 const CONNECTED_INSTRUCTIONS = [

@@ -59,6 +59,8 @@ export const DEFAULT_VOICE_PT_BR = "pf_dora";
 export const PODCAST_VOICES_BY_LOCALE = {
   en: { Alex: "am_fenrir", Sam: DEFAULT_VOICE },
   "pt-BR": { Alex: "pm_alex", Sam: DEFAULT_VOICE_PT_BR },
+  // Kokoro has no Bulgarian voices yet; local podcasts fall back to the English pair.
+  bg: { Alex: "am_fenrir", Sam: DEFAULT_VOICE },
 } as const;
 
 /** Default Kokoro voice matching the active UI locale. */

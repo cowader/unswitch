@@ -5,6 +5,7 @@ import { BRAND, brandCopy, type Locale } from "@shared/brand";
 import { interpolate } from "@shared/i18n";
 import { en, type MessageKey, type Messages } from "@/locales/en";
 import { ptBR } from "@/locales/pt-BR";
+import { bg } from "@/locales/bg";
 import { setApiErrorTranslator } from "./api";
 
 export type { MessageKey };
@@ -12,6 +13,7 @@ export type { MessageKey };
 export const CATALOGS: Record<Locale, Messages> = {
   en,
   "pt-BR": ptBR,
+  bg,
 };
 
 let readLocale: () => Locale = () => BRAND.defaultLocale;

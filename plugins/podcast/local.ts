@@ -18,6 +18,10 @@ const HOSTS_BY_LOCALE: Record<Locale, Record<string, { voice: string; role: stri
     Alex: { voice: PODCAST_VOICES_BY_LOCALE["pt-BR"].Alex, role: "the guide" },
     Sam: { voice: PODCAST_VOICES_BY_LOCALE["pt-BR"].Sam, role: "the curious one" },
   },
+  bg: {
+    Alex: { voice: PODCAST_VOICES_BY_LOCALE.bg.Alex, role: "the guide" },
+    Sam: { voice: PODCAST_VOICES_BY_LOCALE.bg.Sam, role: "the curious one" },
+  },
 };
 
 export function hostsForLocale(locale?: string | null): Record<string, { voice: string; role: string }> {

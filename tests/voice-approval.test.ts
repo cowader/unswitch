@@ -7,6 +7,7 @@ import { approvalPrompt, pendingReview, spokenDecision } from "../src/features/v
 import { voiceReplyDetails } from "../src/features/voice/voiceReply.ts";
 import { en } from "../src/locales/en.ts";
 import { ptBR } from "../src/locales/pt-BR.ts";
+import { bg } from "../src/locales/bg.ts";
 
 const card = (id: string, status: ApprovalPart["status"]): ApprovalPart =>
   ({ type: "approval", id, status, kind: "read", title: id, app: "notes", fields: [] });
@@ -36,6 +37,7 @@ const cases: [Partial<ApprovalPart>, keyof typeof en][] = [
 const languageCases = {
   en: { strings: en, yes: "Yes", no: "No", commands: "Say “Yes” or “No”.", send: "Send." },
   "pt-BR": { strings: ptBR, yes: "Sim", no: "Não", commands: "Diga “Sim” ou “Não”.", send: "Enviar." },
+  bg: { strings: bg, yes: "Да", no: "Не", commands: "Кажете „Да“ или „Не“.", send: "Изпращане." },
 } satisfies Record<Locale, { strings: Record<keyof typeof en, string>; yes: string; no: string; commands: string; send: string }>;
 
 for (const { code: locale } of SUPPORTED_LOCALES) {

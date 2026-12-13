@@ -25,6 +25,7 @@ import { STANDUP_MANIFEST } from "../plugins/standup/manifest.ts";
 import { VISUALS_MANIFEST } from "../plugins/visuals/manifest.ts";
 import { en } from "../src/locales/en.ts";
 import { ptBR } from "../src/locales/pt-BR.ts";
+import { bg } from "../src/locales/bg.ts";
 
 const MAX_UI_COPY_CHARS = 140;
 
@@ -46,6 +47,7 @@ function isNonEmptyStringArray(value: unknown): value is string[] {
 const CATALOGS: Record<Locale, Record<string, string>> = {
   en,
   "pt-BR": ptBR,
+  bg,
 };
 
 function placeholders(str: string): string[] {

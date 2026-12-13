@@ -4,6 +4,7 @@ import { loadPluginLocale, type BuiltInPluginManifest } from "../../server/core/
 import { OURA_DEVELOPER_PORTAL_URL } from "./api.ts";
 
 const ptBR = loadPluginLocale(import.meta.url);
+const bg = loadPluginLocale(import.meta.url, "bg");
 
 export const OURA_MANIFEST: BuiltInPluginManifest = {
   id: "oura",
@@ -32,7 +33,7 @@ export const OURA_MANIFEST: BuiltInPluginManifest = {
     "Plot my Readiness, daytime stress, and resilience trends for the last 30 days",
   ],
   adds: "Adds six read-only Oura Ring health tools.",
-  locales: ptBR ? { "pt-BR": ptBR } : undefined,
+  locales: ptBR || bg ? { ...(ptBR ? { "pt-BR": ptBR } : {}), ...(bg ? { bg } : {}) } : undefined,
 };
 
 const CONNECTED_INSTRUCTIONS = [

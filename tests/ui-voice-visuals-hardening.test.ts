@@ -14,11 +14,13 @@ import { isOutsideLink } from "../src/lib/outside-link.ts";
 import { safeExternalUrl } from "../src/lib/safeUrl.ts";
 import { en } from "../src/locales/en.ts";
 import { ptBR } from "../src/locales/pt-BR.ts";
+import { bg } from "../src/locales/bg.ts";
 import { startTestBroker } from "./helpers/broker-harness.ts";
 
 const LOCALES: Record<Locale, Record<keyof typeof en, string>> = {
   en,
   "pt-BR": ptBR,
+  bg,
 };
 
 describe("Harness 5: Approval vocabulary, link/Markdown XSS, Visuals export escaping & Desktop brokerVerifiesTargets", () => {

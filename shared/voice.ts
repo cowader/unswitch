@@ -10,6 +10,7 @@ export type { VoiceTtsProvider };
 export const VOICE_PREVIEW_TEXT = {
   en: "Hello! Your assistant is ready with streaming ElevenLabs voice.",
   "pt-BR": "Olá! Seu assistente está pronto com voz em streaming do ElevenLabs.",
+  bg: "Здравейте! Вашият асистент е готов с поточен глас от ElevenLabs.",
 } as const;
 
 export type VoicePlaybackSource = { chatId: string; messageId: string } | { preview: true };

@@ -4,6 +4,7 @@ import { loadPluginLocale, type BuiltInPluginManifest } from "../../server/core/
 import type { PodcastQuality } from "./types.ts";
 
 const ptBR = loadPluginLocale(import.meta.url);
+const bg = loadPluginLocale(import.meta.url, "bg");
 
 export const PODCAST_MANIFEST: BuiltInPluginManifest = {
   id: "podcast",
@@ -33,7 +34,7 @@ export const PODCAST_MANIFEST: BuiltInPluginManifest = {
     "Explain this report as a ten-minute conversation for a general audience",
   ],
   adds: "Lets the assistant record podcast episodes locally with Kokoro or via your ElevenLabs key.",
-  locales: ptBR ? { "pt-BR": ptBR } : undefined,
+  locales: ptBR || bg ? { ...(ptBR ? { "pt-BR": ptBR } : {}), ...(bg ? { bg } : {}) } : undefined,
 };
 
 const VOICE_NOTES: Record<PodcastQuality, { voice: string; length: string }> = {

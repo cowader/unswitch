@@ -6,17 +6,17 @@ import { normalizeLocale } from "./brand.ts";
 export const SKILL_CATEGORIES = [
   {
     id: "documents",
-    labels: { en: "Documents & Design", "pt-BR": "Documentos e Design" },
+    labels: { en: "Documents & Design", "pt-BR": "Documentos e Design", bg: "Документи и дизайн" },
     aliases: ["documents", "documentos", "documents & design", "documentos e design", "documents & office", "documentos e office", "office", "files", "arquivos", "design"],
   },
   {
     id: "notes",
-    labels: { en: "Notes & Knowledge", "pt-BR": "Notas e Conhecimento" },
+    labels: { en: "Notes & Knowledge", "pt-BR": "Notas e Conhecimento", bg: "Бележки и знания" },
     aliases: ["notes", "notas", "knowledge", "conhecimento", "obsidian", "notes & knowledge", "notas e conhecimento"],
   },
   {
     id: "productivity",
-    labels: { en: "Productivity & Comms", "pt-BR": "Produtividade e Comunicação" },
+    labels: { en: "Productivity & Comms", "pt-BR": "Produtividade e Comunicação", bg: "Продуктивност и комуникация" },
     aliases: [
       "productivity", "produtividade", "productivity & comms", "produtividade e comunicacao",
       "email", "e-mail", "mail", "calendar", "calendario", "planning", "planejamento",
@@ -25,47 +25,47 @@ export const SKILL_CATEGORIES = [
   },
   {
     id: "finance",
-    labels: { en: "Finance & Accounting", "pt-BR": "Finanças e Contabilidade" },
+    labels: { en: "Finance & Accounting", "pt-BR": "Finanças e Contabilidade", bg: "Финанси и счетоводство" },
     aliases: ["finance", "financas", "accounting", "contabilidade", "finance & accounting", "financas e contabilidade"],
   },
   {
     id: "hr",
-    labels: { en: "Human Resources", "pt-BR": "Recursos Humanos" },
+    labels: { en: "Human Resources", "pt-BR": "Recursos Humanos", bg: "Човешки ресурси" },
     aliases: ["hr", "rh", "human resources", "human-resources", "recursos humanos", "people", "pessoas"],
   },
   {
     id: "legal",
-    labels: { en: "Legal & Compliance", "pt-BR": "Jurídico e Conformidade" },
+    labels: { en: "Legal & Compliance", "pt-BR": "Jurídico e Conformidade", bg: "Право и съответствие" },
     aliases: ["legal", "juridico", "compliance", "conformidade", "legal & compliance", "juridico e conformidade"],
   },
   {
     id: "marketing",
-    labels: { en: "Marketing", "pt-BR": "Marketing" },
+    labels: { en: "Marketing", "pt-BR": "Marketing", bg: "Маркетинг" },
     aliases: ["marketing", "growth"],
   },
   {
     id: "operations",
-    labels: { en: "Operations", "pt-BR": "Operações" },
+    labels: { en: "Operations", "pt-BR": "Operações", bg: "Операции" },
     aliases: ["operations", "operacoes", "ops"],
   },
   {
     id: "product",
-    labels: { en: "Product Management", "pt-BR": "Gestão de Produto" },
+    labels: { en: "Product Management", "pt-BR": "Gestão de Produto", bg: "Продуктов мениджмънт" },
     aliases: ["product", "produto", "product management", "product-management", "gestao de produto", "pm"],
   },
   {
     id: "sales",
-    labels: { en: "Sales", "pt-BR": "Vendas" },
+    labels: { en: "Sales", "pt-BR": "Vendas", bg: "Продажби" },
     aliases: ["sales", "vendas"],
   },
   {
     id: "small-business",
-    labels: { en: "Small Business", "pt-BR": "Pequenas Empresas" },
+    labels: { en: "Small Business", "pt-BR": "Pequenas Empresas", bg: "Малък бизнес" },
     aliases: ["small-business", "small business", "smb", "pequenas empresas"],
   },
   {
     id: "general",
-    labels: { en: "General", "pt-BR": "Geral" },
+    labels: { en: "General", "pt-BR": "Geral", bg: "Общи" },
     aliases: ["general", "geral"],
   },
 ] as const;

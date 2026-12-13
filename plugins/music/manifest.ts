@@ -3,6 +3,7 @@ import { PLUGIN_CAPABILITY_META } from "../../shared/capabilities.ts";
 import { loadPluginLocale, type BuiltInPluginManifest } from "../../server/core/plugins.ts";
 
 const ptBR = loadPluginLocale(import.meta.url);
+const bg = loadPluginLocale(import.meta.url, "bg");
 
 export const MUSIC_MANIFEST: BuiltInPluginManifest = {
   id: "music",
@@ -33,7 +34,7 @@ export const MUSIC_MANIFEST: BuiltInPluginManifest = {
     "Create a 60-second lo-fi instrumental focus track",
   ],
   adds: "Lets the assistant compose original songs and instrumental tracks using your shared ElevenLabs key.",
-  locales: ptBR ? { "pt-BR": ptBR } : undefined,
+  locales: ptBR || bg ? { ...(ptBR ? { "pt-BR": ptBR } : {}), ...(bg ? { bg } : {}) } : undefined,
 };
 
 const CONNECTED_INSTRUCTIONS = [
